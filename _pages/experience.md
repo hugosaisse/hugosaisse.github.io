@@ -29,9 +29,9 @@ Stack: Azure, GCP, LangChain, RAG, document intelligence.
 
 ARTEH
 ======
-**Co-Founder** · Brisbane · 2020 - 2024
+**Founder** · Brisbane · 2020 - 2024
 
-I co-founded ARTEH and led product and technology for an AWS-based climate-risk analytics platform. It automates climate-risk assessment and TCFD-aligned reporting, and received multiple Australian innovation awards.
+I founded ARTEH and led product and technology for an AWS-based climate-risk analytics platform. It automates climate-risk assessment and TCFD-aligned reporting, and received multiple Australian innovation awards.
 
 SUSEP, Brazil's Insurance Regulator
 ======
@@ -41,7 +41,7 @@ I managed the national insurance policies registration system (SRO) in productio
 
 **Project Lead, National Insurance Registration System (SRO)** · 2021 - 2022
 
-I led the project, with six authorized registrars, to build the system that records all insurance operations in the Brazilian market and now handles hundreds of millions of transactions. I owned project management, standards, data architecture, service design, and delivery validation.
+I led the project, with six authorized registrars, to build the system that records all insurance operations in the Brazilian market and now handles six to ten billion transactions a year. I owned project management, standards, data architecture, service design, and delivery validation.
 
 **CTO** · Rio de Janeiro · 2014 - 2019
 
